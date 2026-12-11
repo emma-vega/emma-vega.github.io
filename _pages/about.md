@@ -19,7 +19,10 @@ announcements:
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: # leave blank to include all the news in the `_news` folder
 
-latest_posts: enabled: false scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items limit: 3 # leave blank to include all the blog posts
+latest_posts:
+  enabled: false
+  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts 
+  items limit: 3 # leave blank to include all the blog posts
 ---
 
 I'm a fourth year physics undergrad at UCLA. Currently, I conduct research in percolation theory on networks advised by <a href="https://nordita.org/about/people/nordita-person/mason-porter/" target="_blank"> Prof. Mason Porter</a>, physics graduate student <a href="https://JamesVonRaj.github.io" target="_blank"> James Raj</a>, and <a href="https://ryan-thorngren.github.io/" target="_blank"> Prof. Ryan Thorngren</a>. I'm interested in abstract algebra, statistical physics, plasma physics, and computational mathematics and physics. For more, download my <a href="/assets/pdf/vega_cv.pdf"> CV </a> (last updated May 2026) or shoot me an e-mail!
