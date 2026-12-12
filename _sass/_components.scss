@@ -175,8 +175,21 @@ ul.task-list input[type="checkbox"] {
 .social {
   text-align: center;
 
+  .social-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 1.5rem;
+  }
+
+  .visitor-map {
+    flex: 0 0 auto;
+  }
+
   .contact-icons {
+    flex: 1;
     font-size: 4rem;
+    text-align: right;
 
     a {
       img {
@@ -213,6 +226,19 @@ ul.task-list input[type="checkbox"] {
 
   .contact-note {
     font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .social {
+    .social-row {
+      flex-direction: column;
+    }
+
+    .contact-icons {
+      width: 100%;
+      text-align: center;
+    }
   }
 }
 
