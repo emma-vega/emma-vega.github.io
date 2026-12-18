@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-On this day, my website was born.
+I created this website.
